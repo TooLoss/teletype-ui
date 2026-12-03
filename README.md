@@ -7,7 +7,7 @@ It's a dynamic UI library. You can select a base color, the theme will adapt.
 
 [Demo](https://teletype.bilele.tech/)
 
-![Teletype](/showcase1.png)
+![Teletype](/showcase1.webp)
 
 ---
 
