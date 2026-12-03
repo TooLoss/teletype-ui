@@ -219,8 +219,8 @@
     <h2>Badges</h2>
     <Flex gap="s4">
         <Badge>badge</Badge>
-        <Badge>badge</Badge>
-        <Badge>badge</Badge>
+        <Badge reactive>recative badge</Badge>
+        <Badge reactive variant="outline">reactive badge</Badge>
         <Badge icon={Check}>badge</Badge>
         <Badge icon={Github}>github</Badge>
     </Flex>
