@@ -311,7 +311,7 @@
         <h1>About-me ?</h1>
         <Flex align="center">
             {#each socials as s}
-                <Social {...s} />
+                <Social {...s} size="1.5rem" />
             {/each}
         </Flex>
     </Stack>
